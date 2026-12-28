@@ -9,10 +9,8 @@ import pyarrow.parquet as pq
 # 1. Configurações e Credenciais
 # Lê de variáveis de ambiente ou utiliza os valores padrão do ambiente
 S3_ENDPOINT = os.getenv("AWS_ENDPOINT_URL", "http://localhost:9000")
-AWS_ACCESS_KEY_ID = os.getenv("AWS_ACCESS_KEY_ID", "OQJMFP859AQZ6YSCVKIC")
-AWS_SECRET_ACCESS_KEY = os.getenv(
-    "AWS_SECRET_ACCESS_KEY", "qrjp4DK1R388qQuf8ck+nv492ynTKfuQhU2ODSr9"
-)
+AWS_ACCESS_KEY_ID = os.getenv("AWS_ACCESS_KEY_ID")
+AWS_SECRET_ACCESS_KEY = os.getenv("AWS_SECRET_ACCESS_KEY")
 BUCKET_NAME = "datalake"
 PREFIX_BRONZE = "bronze/cdc/clientes_lake/"
 
